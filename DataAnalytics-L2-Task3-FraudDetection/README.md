@@ -68,10 +68,10 @@ Logistic Regression coefficients (direction and magnitude) and Random Forest fea
 After running the notebook, fill in your own numbers:
 
 | Model | Accuracy | Precision | Recall | F1-Score | AUC-ROC | AUC-PR |
-|---|---|---|---|---|---|
-| Logistic Regression | 0.9868 | 0.1060 | 0.8980 | 0.1897 | 0.9682 | 0.7156
-|---|---|---|---|---|---|
-| Random Forest | 0.9991 | 0.6917 | 0.8469 | 0.7615 | 0.9829 |	0.8591
+
+| Logistic Regression | 0.9868 | 0.1060 | 0.8980 | 0.1897 | 0.9682 | 0.7156 |
+
+| Random Forest | 0.9991 | 0.6917 | 0.8469 | 0.7615 | 0.9829 |	0.8591 |
 
 ## Key Takeaways
 - **Recall is the priority metric.** A missed fraud (false negative) usually costs far more than a false alarm (false positive), but recall must be balanced against precision so the system stays usable.
