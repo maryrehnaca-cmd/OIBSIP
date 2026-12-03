@@ -70,6 +70,7 @@ After running the notebook, fill in your own numbers:
 | Model | Accuracy | Precision | Recall | F1-Score | AUC-ROC | AUC-PR |
 |---|---|---|---|---|---|
 | Logistic Regression | 0.9868 | 0.1060 | 0.8980 | 0.1897 | 0.9682 | 0.7156
+|---|---|---|---|---|---|
 | Random Forest | 0.9991 | 0.6917 | 0.8469 | 0.7615 | 0.9829 |	0.8591
 
 ## Key Takeaways
